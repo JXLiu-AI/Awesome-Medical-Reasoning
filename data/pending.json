@@ -1,5 +1,42 @@
 [
   {
+    "id": "2611.41558",
+    "version_id": "2611.41558v1",
+    "title": "ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection",
+    "abstract": "Zero-shot anomaly detection (ZSAD) aims to identify anomalies in unseen categories without target-category training samples. Dominant methods learn normal and anomalous prototypes on an auxiliary dataset and detect anomalies via feature matching. However, this prototype-matching paradigm faces two key limitations: (i) heavy reliance on seen anomaly priors, which restricts generalization under unknown anomalies or domain shifts; and (ii) the neglect of intra-image local contextual relationships. To move beyond this paradigm, we conceptualize anomalies as spatial inconsistencies violating local contextual patterns and propose \\textbf{ReTTT-AD}, establishing image-adaptive neighborhood prediction as the basis for anomaly discrimination. Specifically, our core Residual Local-TTT Block (RL-TTT) adapts a spatially shared predictor via a single-step Test-Time Training (TTT) update using neighborhood-to-center signals from the test image itself, modeling image-specific local regularities and capturing anomalies through prediction residuals. Furthermore, Normal-Tail Regularization (NTR) suppresses high-residual responses in complex normal regions, while a Global Anomaly Readout (GAR) module provides complementary image-level evidence. Extensive experiments across 14 benchmarks demonstrate that ReTTT-AD significantly outperforms state-of-the-art methods on both industrial and medical anomaly localization tasks.",
+    "authors": [
+      "Ke Xu",
+      "Peiyuan Li",
+      "Yanning Hou",
+      "Minghan Fan",
+      "Jianfeng Qiu"
+    ],
+    "date": "2026-11-30",
+    "updated": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.41558",
+    "primary_category": "cs.CV",
+    "comment": "10 pages, 6 figures, 7 tables",
+    "suggested_category": "benchmark",
+    "suggest_score": 0.667
+  },
+  {
+    "id": "2611.40527",
+    "version_id": "2611.40527v1",
+    "title": "Adversarial Vulnerability of Relational Reasoning in LVLMs",
+    "abstract": "Large Vision-Language Models (LVLMs) are increasingly deployed in safety-critical applications, like medical image understanding, yet remain vulnerable to adversarial image perturbations. While prior work has primarily focused on LVLMs' overall robustness, we investigate whether adversarial attacks disproportionately affect relational understanding compared to object recognition in Visual Question Answering (VQA) tasks. Evaluating six LVLMs, including adversarially fine-tuned defense models, across four benchmarks requiring object-level and relational visual reasoning under adversarial attacks, we frequently observe greater accuracy loss in relation-based tasks than in object-based ones. We quantify this disparity by presenting two complementary diagnostic metrics defined as the ratio and gap of these two capability-specific drops under attack. A controlled image-paired evaluation provides further evidence of this disparity while reducing potential confounding from differences in the evaluated images, and a comparison against Gaussian noise reaffirms that the vulnerability is specific to adversarial optimization rather than general image corruption. A similar relational gap in domain-specific medical LVLMs highlights potential concern that capability-level disparities warrant further investigation in medical image understanding. Finally, our analysis of three adversarially fine-tuned models reveals a persistent residual capability-level gap, motivating more fine-grained robustness evaluation strategies for LVLMs.",
+    "authors": [
+      "Kawshik Banerjee",
+      "Khaled Mohammed Saifuddin"
+    ],
+    "date": "2026-11-30",
+    "updated": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.40527",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "mllm-imaging",
+    "suggest_score": 0.905
+  },
+  {
     "id": "2611.37274",
     "version_id": "2611.37274v1",
     "title": "Intern-Med: Step-Level Credit Assignment for Medical Reasoning",
