@@ -1,5 +1,43 @@
 [
   {
+    "id": "2612.01507",
+    "version_id": "2612.01507v1",
+    "title": "SPIRE: Spatially-grounded Progressive Injection with Reciprocal Exchange for Medical Reasoning Segmentation",
+    "abstract": "Medical reasoning segmentation aims to generate precise target masks and spatially consistent positional explanations from natural-language queries. However, existing approaches often lack progressively refined spatial guidance for accurate target localization and delineation, while effective guidance injection remains challenging due to the insufficient correspondence between spatial maps and their associated semantic conditions. Moreover, limited or unidirectional vision-language interaction prevents intermediate segmentation evidence from informing shared representations for mask and text generation. To address these limitations, we propose SPIRE, a unified framework that couples a multimodal large language model with diffusion-based mask generation through three complementary modules. Multi-Granularity Spatial Reasoning supervises successive, interdependent latent states, yielding paired spatial probability maps and semantic conditions at complementary granularities. Mask-Guided Attention Injection then modulates each condition's diffusion attention with its paired map, preserving semantic--spatial correspondence during mask generation. Furthermore, Reciprocal Vision--Language Exchange returns intermediate segmentation features to the language model, whose updated representations guide mask completion and positional explanation, promoting spatial consistency between them. Experiments across six imaging modalities demonstrate state-of-the-art segmentation quality and mask--text spatial consistency, while ablations support the effectiveness of all three modules.",
+    "authors": [
+      "Xinting Zhang",
+      "Jiayuan Xie",
+      "Yangyang Xu",
+      "Jun Yu"
+    ],
+    "date": "2026-12-01",
+    "updated": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.01507",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "mllm-imaging",
+    "suggest_score": 0.302
+  },
+  {
+    "id": "2612.01001",
+    "version_id": "2612.01001v1",
+    "title": "UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation",
+    "abstract": "In-context segmentation promises to segment novel structures from a single annotated exemplar, but existing methods remain brittle for 3D medical volumes, especially under cross-domain and cross-modal shifts. We introduce UniMedMICS, a training-free framework for universal multimodal in-context 3D medical image segmentation. Our key idea is to disentangle contextual prior generation from final mask prediction: instead of directly transferring support-query correspondences into a segmentation output, UniMedMICS first aggregates complementary context cues and then converts them into dense prompts for an off-the-shelf interactive segmentation model. Specifically, we combine structural priors from test-time optimized registration, domain-invariant semantic correspondences from localized feature matching, and anatomy-aware global priors from vision-language and spatial context models. To improve robustness under severe distribution shift, we further introduce a lightweight quality-control mechanism that scores and filters unreliable context branches before fusion. The resulting fused context is transformed into multi-axial positive and negative scribbles and bounding-box prompts for full-resolution 3D inference with nnInteractive. Across seven datasets spanning CT, MRI, abdominal, cardiac, and pelvic anatomies, UniMedMICS achieves state-of-the-art performance on intra-dataset, cross-domain, and cross-modal in-context segmentation, including challenging CT-MRI transfer settings. Our results establish UniMedMICS as a practical and scalable recipe for annotation-efficient 3D medical segmentation. Source codes are at: https://github.com/ucsdbiag/UniMedMICS",
+    "authors": [
+      "Soumitri Chattopadhyay",
+      "Yinzhu Jin",
+      "Basar Demir",
+      "Marc Niethammer"
+    ],
+    "date": "2026-12-01",
+    "updated": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.01001",
+    "primary_category": "cs.CV",
+    "comment": "\\c{opyright} 2027 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works",
+    "suggested_category": "mllm-imaging",
+    "suggest_score": 0.905
+  },
+  {
     "id": "2611.41558",
     "version_id": "2611.41558v1",
     "title": "ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection",
