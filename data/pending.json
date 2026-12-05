@@ -1,5 +1,132 @@
 [
   {
+    "id": "2612.05076",
+    "version_id": "2612.05076v1",
+    "title": "Dynamic Prediction of Diagnostic Success for Formative Triage in AI-simulated Patient Encounters",
+    "abstract": "AI-simulated patients allow medical students to practise clinical reasoning while generating digital records of dialogue, notes, reflections and platform actions. Assessing clinical reasoning during these encounters remains challenging because final diagnoses provide limited information about reasoning processes, whereas direct observation is resource-intensive. Whether these digital records can provide signals for formative support before encounter completion remains uncertain. We examined whether dynamic predictive modelling could function as a triage mechanism for formative review by repeatedly estimating, as each student's record accumulated, the probability of diagnostic non-success, defined as a final differential diagnosis that did not fully identify the case reference diagnoses. We retrospectively developed and validated case-specific models using 5,338 records from 718 students across eight diagnostic cases at two Chinese medical schools. Students had up to 120 minutes per case, with estimates updated every five minutes. Student-grouped nested cross-validation yielded AUCs of 0.665-0.857 at 60 minutes and 0.746-0.910 at 120 minutes. After recalibration, 60-minute estimates had calibration slopes of 0.891-1.033. Across the eight cases, mean 120-minute cross-school AUCs were 0.831 and 0.733 after larger- and smaller-cohort training, respectively. Recalibration with target-school outcomes improved calibration after model transfer. The locally validated estimates could help instructors prioritise ongoing encounters for educator review and could also provide a basis for prospective evaluation of model-triggered, process-focused support. Future studies should determine whether model-guided review or support improves learning while preserving students' responsibility for diagnostic reasoning.",
+    "authors": [
+      "Xinyu Li",
+      "Zijian Li",
+      "Mengyu Xia",
+      "Luzhen Tang",
+      "Jiaqi Xu",
+      "Kaixun Yang",
+      "Naping Chen",
+      "Changmin Lin",
+      "Danijela Gašević",
+      "Dragan Gašević",
+      "Yizhou Fan"
+    ],
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.05076",
+    "primary_category": "cs.HC",
+    "comment": "",
+    "suggested_category": "clinical-alignment",
+    "suggest_score": 0.603
+  },
+  {
+    "id": "2612.05599",
+    "version_id": "2612.05599v1",
+    "title": "Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning",
+    "abstract": "Interactive reasoning over gigapixel whole-slide images (WSIs) requires agents to seek visual evidence across vast regions and make decisions through multiple interactions. Training such agents is challenging, as coordinate-based navigation requires models to jointly handle spatial localization and diagnostic reasoning, with localization errors potentially affecting subsequent decisions. Meanwhile, teacher-trajectory imitation provides limited supervision for the states students encounter. We introduce STAGER (Student-state Training with Aligned Guidance for Evidence-Grounded Reasoning), a student-state-aligned training framework that decouples spatial retrieval from agent reasoning through a frozen vision-language retriever. Rather than imitating complete teacher trajectories, STAGER provides guidance from a stronger teacher at student-visited states, followed by outcome-based reinforcement learning. Across five WSI tasks, STAGER's student-state supervision outperforms teacher-trajectory imitation on both 9B and 4B agents. With subsequent GRPO refinement, STAGER achieves up to 44.77% Macro accuracy for a 9B agent (vs. 35.25% untuned), comparable to an unadapted 35B agent (44.99%) under the same retrieval interface. Behavioral and fixed-evidence analyses further suggest that these gains extend beyond evidence selection to more effective reasoning and decision-making from visual observations.",
+    "authors": [
+      "Yicong Wu",
+      "Mingyuan Li",
+      "Hans Moen",
+      "Shaoxiong Ji"
+    ],
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.05599",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "mllm-pathology",
+    "suggest_score": 1.134
+  },
+  {
+    "id": "2612.05542",
+    "version_id": "2612.05542v1",
+    "title": "Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment",
+    "abstract": "This study introduces Mathematical AI-Feedback Maps, instructor-architected diagnostic flowcharts in which the points of logical divergence are predefined by the instructor and rendered for individual students through a human-in-the-loop (HITL) AI pipeline. We investigate whether supplementing traditional text feedback with these visual logic traces improves students' error localisation and reduces extraneous cognitive load, yields incremental gains in perceived clarity and actionability, and shifts students' causal attribution towards internal, controllable logical failure.",
+    "authors": [
+      "Lili Chen",
+      "Winn Wing-Yiu Chow",
+      "Andrew Chester",
+      "Sachitha Bandara",
+      "Stella Peng"
+    ],
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.05542",
+    "primary_category": "cs.AI",
+    "comment": "",
+    "suggested_category": "",
+    "suggest_score": 0.0
+  },
+  {
+    "id": "2612.05647",
+    "version_id": "2612.05647v1",
+    "title": "Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation",
+    "abstract": "Agentic reasoning segmentation enables vision-language models (VLMs) to interact with segmentation tools through spatial prompts and iterative feedback. In such systems, segmentation failures can arise at multiple stages, including target localization, prompt generation, mask prediction, and candidate selection. However, existing approaches often optimize agent tool-use strategies or segmentation models in isolation, overlooking how changes in one component affect the other. The agent determines the prompts received by the tool, while the tool's outputs influence the agent's subsequent decisions. We propose Seg-RSI, a recursive Harness-Tool Co-Evolution framework that jointly improves an executable agent harness and a trainable segmentation tool while keeping the underlying VLM frozen. Specifically, Experience-Guided Harness Evolution diagnoses interaction failures from execution trajectories and revises the executable harness to improve the agent's tool-use behavior, while Agent-Conditioned Tool Evolution optimizes the segmentation tool using prompts generated by the evolved agent and ground-truth supervision. The updated system then generates new execution experience to guide the next round of evolution. Evolved on ReasonSeg, Seg-RSI achieves average gains of 4.77 percentage points in cIoU and 2.19 in gIoU across four reasoning segmentation benchmarks, improving both metrics on all four. Further evaluations show promising generalization to medical out-of-distribution benchmarks.",
+    "authors": [
+      "Xingyu Qian",
+      "Jiayang Xu",
+      "Yuelin Zhang",
+      "Songyou Li",
+      "Yufei Li",
+      "Jiacheng Cen",
+      "Dan Shen",
+      "Wenbing Huang"
+    ],
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.05647",
+    "primary_category": "cs.CV",
+    "comment": "12 pages, 5 figures, including supplementary material",
+    "suggested_category": "mllm-imaging",
+    "suggest_score": 0.603
+  },
+  {
+    "id": "2612.04991",
+    "version_id": "2612.04991v1",
+    "title": "SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding",
+    "abstract": "Vision-language models (VLMs) have shown promising performance in ultrasound understanding, yet existing benchmarks primarily assess categorical recognition and reasoning, leaving their quantitative measurement capabilities largely unexplored. We introduce SonoMeasure, a benchmark comprising 33,577 ultrasound images from 22 public datasets and 140,552 continuous question-answer pairs. SonoMeasure evaluates two complementary task families: radiomic-style lesion quantification, covering geometric and regional intensity-based features, and anatomical biometry across diverse clinical applications. To investigate the role of localization in quantitative measurement, we evaluate each question with and without expert-provided spatial guidance (segmentation masks or measurement overlays). Across 15 general-purpose and medical VLMs, spatial guidance substantially improves geometric quantification for stronger models, reducing GPT-6-Sol's geometry error from 23.0% to 4.5%, while intensity-based errors remain largely unchanged. Medical domain adaptation provides inconsistent benefits, and models frequently produce prompt-driven numerical defaults rather than image-grounded estimates. These findings reveal that accurate localization does not necessarily translate into reliable quantitative measurement, particularly for regional intensity statistics, highlighting persistent limitations in VLMs' quantitative ultrasound understanding. Data and code will be publicly released.",
+    "authors": [
+      "Yasamin Medghalchi",
+      "Ali Balapour",
+      "Mohammad Asadi",
+      "Moein Heidari",
+      "Faraz Hach",
+      "Ilker Hacihaliloglu"
+    ],
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.04991",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "benchmark",
+    "suggest_score": 0.667
+  },
+  {
+    "id": "2612.04873",
+    "version_id": "2612.04873v1",
+    "title": "Qure-VL: Long-Tail Automated Radiology Report Generation",
+    "abstract": "Automated chest radiograph reporting requires broad finding coverage and control over missed and unsupported abnormalities. We present Qure-VL, a compact vision-language model built on Qwen3.5-2B, for reporting across more than 100 finding concepts with explicit finding-level decision control. A three-stage curriculum beginning with 10.62 million training conversations integrates full-ontology JSON, RadThought long-form reasoning, hierarchical knowledge graphs, spatial grounding, and report synthesis. A fused 132-label ML-Decoder head shares visual features with the language decoder, enabling per-finding thresholds, calibration, and optional prediction context. Positive presence-token weighting adjusts the decoder's decision objective. On a retrospective 31,000-film cohort enriched for rare findings, the final head achieved macro AUROC 0.887 over 32 findings. Between Stage 2 and an intermediate Stage 3 checkpoint, decoder sensitivity increased from 0.233 to 0.533 and Youden's J from 0.220 to 0.447 over 45 ontology keys. Classification-first reporting achieved CheXbert micro-F1 0.539 (95% CI: 0.536-0.543), exceeding five open medical VLMs and four closed-source models under the evaluated protocols, with a report returned for every film. The paired gain over the strongest closed-source model was 0.011 (95% CI: 0.007-0.014). Head-derived context provided no detectable additional gain once an explicit classification turn was present. Qure-VL combines broad reporting, structured reasoning, grounding, and adjustable finding decisions within a 2.73-billion-parameter model, offering a compact foundation for potential deployment in resource-constrained environments.",
+    "authors": [
+      "Sahil Sahil",
+      "Janhavi Prabhu",
+      "Manoj Tadepalli"
+    ],
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.04873",
+    "primary_category": "cs.AI",
+    "comment": "",
+    "suggested_category": "mllm-imaging",
+    "suggest_score": 1.508
+  },
+  {
     "id": "2612.04036",
     "version_id": "2612.04036v1",
     "title": "Pessimistic Process Supervision for Medical Reasoning",
