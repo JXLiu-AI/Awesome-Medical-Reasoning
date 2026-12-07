@@ -1,5 +1,74 @@
 [
   {
+    "id": "2612.07869",
+    "version_id": "2612.07869v1",
+    "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+    "abstract": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering. We find that existing models often mislocalize relevant regions and retain substantial question-answering performance even without the image. Increasing decoder capacity offers limited improvement, suggesting that visual learning remains an important bottleneck. To address both failures, we propose PathoVERA, a perception-centered approach to learning and using visual evidence in pathology. First, we adapt the vision encoder with region-level supervised fine-tuning, so that its representations capture both the morphology and the location of the evidence a query refers to. Second, we introduce perception-based reinforcement learning with pathology-specific rewards that also shape how the model reasons about the evidence before answering. Finally, at inference, PathoVERA selects a consensus box across rotated and reflected views for grounding and reasons before answering for VQA, with no labels or parameter updates. Across public pathology grounding and question-answering benchmarks, PathoVERA improves grounding over baselines and shows greater performance gains from the presence of the image in our image-dependence comparisons. Extensive comparisons show that strengthening visual learning improves grounding more than increasing the decoder's capacity. The improvements also transfer to out-of-distribution datasets, supporting the value of learning visual evidence for generalizable pathology reasoning.",
+    "authors": [
+      "Sameer Ambekar",
+      "Gexin Huang",
+      "Myeongkyun Kang",
+      "Beidi Zhao",
+      "Zu-hua Gao",
+      "Daniel M. Lang",
+      "Julia A. Schnabel",
+      "Xiaoxiao Li"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://arxiv.org/abs/2612.07869",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "mllm-imaging",
+    "suggest_score": 1.508
+  },
+  {
+    "id": "2612.06672",
+    "version_id": "2612.06672v1",
+    "title": "CT Reasoning with Fewer Visual Tokens through Adaptive 3D Inspection",
+    "abstract": "Interpreting computed tomography (CT) requires both whole-volume context and fine detail of abnormalities occupying only a small fraction of the scan. Whole-volume encoding in existing CT vision-language models (VLMs) faces a dilemma: coarse sampling saves visual tokens but may obscure small abnormalities, whereas fine sampling preserves detail but incurs a high token cost across the entire volume. With visual input fixed before reasoning, these models also cannot revisit the scan for detail as needed. Inspired by radiologists' practice of surveying a scan before inspecting selected regions closely, we introduce ReViCT, a native 3D VLM with adaptive 3D inspection. ReViCT first reads the entire CT coarsely, then returns to the original scan during reasoning to inspect selected regions with finer 3D sampling, acquiring detail only where closer examination is needed. Across six CT question-answering tasks, ReViCT outperforms the compared general-purpose, closed-source, and medical VLMs, and is also more accurate than fine-tuned whole-volume encoding with the same backbone. On LIDC-IDRI nodule presence, where coarse sampling may obscure the target, it reaches 0.949 AUROC against 0.808 for the best of these VLMs, while reducing the visual tokens of whole-volume encoding from 13,824 to 3,456, a quarter of the original count. For nodules smaller than 6 mm, whose identification especially depends on fine spatial detail, sampling the inspected regions at 1 mm instead of 4 mm improves AUROC by 0.17. These results show that acquiring fine 3D detail where needed is more effective than sampling the entire CT more finely.",
+    "authors": [
+      "Zhipeng Tang",
+      "Wuao Liu",
+      "Benlu Wang",
+      "Jiaqing Yu",
+      "Juncheng Huang",
+      "Chin Siang Ong",
+      "Hong Yu",
+      "Zonghai Yao",
+      "Erik Learned-Miller"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://arxiv.org/abs/2612.06672",
+    "primary_category": "cs.CV",
+    "comment": "11 pages, 3 figures, 4 tables",
+    "suggested_category": "mllm-imaging",
+    "suggest_score": 0.905
+  },
+  {
+    "id": "2612.06609",
+    "version_id": "2612.06609v1",
+    "title": "SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos",
+    "abstract": "Surgeons improve by reviewing recorded operations, and the questions they ask there can rarely be answered from a single frame: Did the capsulorhexis stay controlled? When did the complication begin? How long did each step take? Answering them means searching a long procedure for a brief moment, inspecting and measuring what happens there, and judging it against how the operation should unfold. Tool-using agents are built for exactly this kind of active investigation, yet no benchmark tests whether they can carry it out on surgical video. We introduce SURGENT, a benchmark for tool-using agents on surgical video, developed with surgeons and built on cataract surgery, one of the most common operations worldwide. SURGENT contains 1,905 tasks that probe situation awareness, surgical technique, intraoperative events, and temporal reasoning. Every task comes with a clinician-verified, executable trajectory over 20 diverse tools for temporal search, perception, spatial localization, measurement, and knowledge retrieval, totalling 9,198 verified steps. We evaluate agents in three complementary modes: predicting each next step from a verified history, solving each task end to end with live tool outputs, and auditing whether their reasoning is grounded in evidence and consistent with the surgical workflow. Benchmarking 17 general, medical, and proprietary vision-language models, we find that the strongest agents answer fewer than half of the questions (46.0%) and open- weight agents at most 31.4%. When given oracle clinician- verified evidence, open-weight agents gain up to 48 points, indicating that finding the evidence, rather than reasoning over it, is the main bottleneck. Code and data are available at https://github.com/Tajamul21/SURGENT",
+    "authors": [
+      "Tajamul Ashraf",
+      "Tomas A. Cort",
+      "Ibrahim Dehshini Ali",
+      "Shameema Sikder",
+      "S. Swaroop Vedula",
+      "Daniel Khashabi",
+      "Vishal M. Patel"
+    ],
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.06609",
+    "primary_category": "cs.CV",
+    "comment": "Webpage: https://tajamul21.github.io/SURGENT/",
+    "suggested_category": "clinical-alignment",
+    "suggest_score": 0.603
+  },
+  {
     "id": "2612.05076",
     "version_id": "2612.05076v1",
     "title": "Dynamic Prediction of Diagnostic Success for Formative Triage in AI-simulated Patient Encounters",
