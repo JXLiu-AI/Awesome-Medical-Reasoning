@@ -1,5 +1,68 @@
 [
   {
+    "id": "2612.12740",
+    "version_id": "2612.12740v1",
+    "title": "FineDent: Findings-Centric Dental Vision-Language Representations through Joint Understanding and Generation",
+    "abstract": "Recent dental multimodal large language models (MLLMs) have shown promising performance in panoramic radiograph interpretation, yet training with answer-level supervision on full images may favor coarse global correlations and dataset priors over subtle lesion-specific evidence, particularly when abnormalities occupy only a small image region. To address this limitation, we introduce FineDent, a curriculum-based framework that integrates dental knowledge initialization, joint understanding--generation learning, and progressive diagnostic reinforcement learning. In particular, within the joint learning stage, finding-conditioned generation complements multimodal understanding by explicitly modeling pathology-specific radiographic appearances and same-anatomy visual changes, while diagnostic readback transfers this knowledge to the native understanding pathway.Besides, existing dental benchmarks largely rely on full-image QA, leaving it unclear whether models truly learn finding-specific radiographic patterns. We therefore introduce OralDiag, a new benchmark comprising 481 open-ended questions from 406 panoramic-radiograph groups across two complementary tracks: a localized-evidence track evaluating finding recognition and visual-evidence interpretation, and a clinical-context track evaluating case-level diagnostic reasoning. FineDent achieves an overall score of 57.40 on MMOral-OPG, outperforming the strongest baseline by 12.05 points. On OralDiag, it scores 45.95 across all questions and 54.31 on the localized-evidence track, ranking first among the evaluated open-weight models on both measures.",
+    "authors": [
+      "Jiyao Yang",
+      "Yutong Xie",
+      "Ian Reid"
+    ],
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.12740",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "benchmark",
+    "suggest_score": 0.667
+  },
+  {
+    "id": "2612.13552",
+    "version_id": "2612.13552v1",
+    "title": "Training Language Models to Orchestrate Their Own Exploration",
+    "abstract": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions. We call this phenomenon exploration contraction. Multi-agent orchestration offers a promising way to sustain further exploration: an orchestrator explicitly reasons about which directions to explore, while separate agents execute these directions in parallel. However, we find that existing LLMs struggle to orchestrate exploration effectively. They often spend substantial compute solving problems themselves, propose redundant directions, and terminate exploration prematurely, and these pathologies do not reduce as we scale model size. Consequently, multi-agent orchestration with existing LLMs yields only minor improvements over simple CoTs. To address this, we introduce LOrE (Learning to Orchestrate Exploration), a two-stage procedure for training an orchestrator LLM to coordinate multi-agent exploration. We first midtrain the model on synthetic rollouts designed to instill effective orchestration behaviors. We then optimize the orchestrator via multi-turn RL, combining downstream task rewards with an exploration bonus. Our 9B and 27B orchestrators trained with LOrE sustain broader exploration and continue improving performance as test-time compute scales beyond 1M tokens on research-level benchmarks in computer science, mathematics, and the natural sciences.",
+    "authors": [
+      "Ian Wu",
+      "Yuxiao Qu",
+      "Amrith Setlur",
+      "Shilun Li",
+      "Xuandi Ren",
+      "Satyaki Chakraborty",
+      "Venkatesan Guruswami",
+      "Aviral Kumar"
+    ],
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.13552",
+    "primary_category": "cs.LG",
+    "comment": "preprint v1; 2026-12-08",
+    "suggested_category": "agentic-diagnosis",
+    "suggest_score": 0.632
+  },
+  {
+    "id": "2612.12627",
+    "version_id": "2612.12627v1",
+    "title": "TopoPath-Zero: Topology-Constrained Multi-Vision-Language Reasoning for Label-Free Histopathology Tissue Segmentation",
+    "abstract": "Zero-shot histopathology tissue segmentation reduces dependence on costly pixel-level annotations, making it valuable for scalable computational pathology. However, existing VLM-based methods struggle with morphological and staining variations, often producing fragmented masks, confusing similar tissues, and missing tumor-associated stroma. To address these challenges, we propose TopoPath-Zero, a training-free multi-VLM reasoning framework for label-free histopathology tissue segmentation. Specifically, Multi-VLM Semantic Arbitration integrates complementary zero-shot predictions from pathology VLMs through fixed class-aware routing, reducing model-specific semantic bias without target supervision. To restore morphologically plausible tissue structures, Stain-Topology Refinement combines H\\&E stain cues, image-adaptive class prototypes, and multi-scale superpixels to conservatively correct locally inconsistent regions. Finally, Source-Aware Dual-DINO Rescue exploits frozen DINO feature spaces to recover missed stromal regions using source-dependent conversion rules and pathology plausibility gates, followed by class-aware topology cleanup. Experiments on LUAD-HistoSeg and GCSS-WSSS demonstrate that TopoPath-Zero outperforms existing zero-shot segmentation methods.",
+    "authors": [
+      "Guodong Pan",
+      "Hualong Zhang",
+      "Zihan Huan",
+      "Siyang Feng",
+      "Yang Zheng",
+      "Rushi Lan",
+      "Xipeng Pan"
+    ],
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.12627",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "mllm-pathology",
+    "suggest_score": 0.756
+  },
+  {
     "id": "2612.10545",
     "version_id": "2612.10545v1",
     "title": "CADS-Eval: A Quality Evaluation Framework for Chinese Ambient Digital Scribing",
