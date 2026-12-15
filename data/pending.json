@@ -1,5 +1,171 @@
 [
   {
+    "id": "2612.22478",
+    "version_id": "2612.22478v1",
+    "title": "RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation",
+    "abstract": "Medication recommendation is an important task in clinical decision support, aiming to identify a safe medication set for the target visit. Existing methods have improved predictive performance and medical reasoning. However, most methods still provide limited traceable evidence for specific medication choices and make little distinction among different medication needs. To address these limitations, we propose RxMAS, an evidence-driven multi-agent system for traceable medication recommendation. RxMAS treats the complete medication set as the decision unit in a hierarchical candidate space that distinguishes the continuation of current medications from the selection of additional medications. A dual-source evidence mechanism integrates empirical prescribing evidence with medical knowledge evidence. The resulting evidence is used to assess candidate medication combinations in terms of therapeutic goal coverage, support from prescribing priors, and patient-specific safety risks. The system links medication inclusion or exclusion decisions to supporting evidence, establishing a traceable evidence trail for an auditable recommendation report. Experiments on MIMIC-III and MIMIC-IV show that RxMAS improves medication recommendation performance and effectively controls drug-drug interaction risk.",
+    "authors": [
+      "Yue He",
+      "Huangwei Chen",
+      "Zuyi Long",
+      "Tianyu Lin",
+      "Yumeng Guo",
+      "Feiwei Qin",
+      "Zhu Zhu"
+    ],
+    "date": "2026-12-14",
+    "updated": "2026-12-14",
+    "url": "https://arxiv.org/abs/2612.22478",
+    "primary_category": "cs.AI",
+    "comment": "9 pages, 4 figures, 5 tables",
+    "suggested_category": "agentic-diagnosis",
+    "suggest_score": 0.632
+  },
+  {
+    "id": "2612.21321",
+    "version_id": "2612.21321v1",
+    "title": "Sequential Reasoning in Ophthalmology using Large Language Models",
+    "abstract": "Large language models (LLMs) achieve high diagnostic accuracy on static vignettes, but their performance when independently acquiring clinical information remains uncertain. We evaluated 9 LLMs in 3 capability tiers on 100 published ophthalmology vignettes adapted for sequential encounters, comparing single-agent reasoning with a domain-adapted, role-structured Microsoft AI Diagnostic Orchestrator (MAI-DxO) across 6 information-access and budget conditions, and benchmarked unbudgeted performance against 10 closed-book ophthalmology trainees using the same frozen gatekeeper and judge. Pooled accuracy increased from 90.3% with single-agent reasoning to 93.2% with unbudgeted MAI-DxO (risk difference [RD], +2.9 percentage points [95% CI, +0.8 to +5.0]; P = .007), driven by open-weight models (85.3% vs 93.3%; RD, +8.0; P < .001). Composite clinical scores remained similar (P = .32), whereas mean pre-diagnostic expenditure rose by $40.30 (+10.9%; P < .001). Accuracy rose from 33.3% (presenting complaint) to 69.2% (history; P < .001) and 89.6% (bedside examination; P < .001), with diminishing returns from ancillary testing (91.0%-93.2%) despite rising costs (all P < .001). Compared with trainees (79.5% accuracy; composite score, 15.78; mean pre-diagnostic expenditure, $322.32), 5 of 9 single-agent models (range, 79.0%-97.0%) and 7 of 9 unbudgeted MAI-DxO models (range, 87.0%-97.0%) achieved significantly higher accuracy (P <= .04), all 9 achieved higher composite scores (P <= .006), and 3 of 9 in each arm incurred significantly higher expenditure (P <= .04). Overall, history taking and bedside examinations drove most diagnostic performance, role-structured prompting primarily benefited lower-baseline models, and most LLMs outperformed ophthalmology trainees in this text-based simulation, supporting prospective validation of budget-aware sequential workflows in clinical settings.",
+    "authors": [
+      "Fares Antaki",
+      "Sean T. Berkowitz",
+      "Ariel Yuhan Ong",
+      "Mertcan Sevgi",
+      "Renaud Duval",
+      "Danny A. Mammo",
+      "Sumit Sharma",
+      "Sunil K. Srivastava",
+      "Roxanne Crosby-Nwaobi",
+      "Pearse A. Keane",
+      "Yih Chung Tham",
+      "Ophthalmology SDBench Study Group"
+    ],
+    "date": "2026-12-14",
+    "updated": "2026-12-14",
+    "url": "https://arxiv.org/abs/2612.21321",
+    "primary_category": "cs.AI",
+    "comment": "",
+    "suggested_category": "benchmark",
+    "suggest_score": 0.667
+  },
+  {
+    "id": "2612.20329",
+    "version_id": "2612.20329v1",
+    "title": "CogFaith: Counterfactual Auditing of LLM Rationales for Cognitive Screening from Language",
+    "abstract": "Large language models (LLMs) are increasingly explored for language-based cognitive screening from picture-description speech, such as the classic Cookie Theft task, and can provide natural-language rationales alongside their predictions. In clinical and caregiving settings, these rationales are not incidental: they may shape how clinicians interpret a cognitive change or plan follow-up care, so whether a model's stated reasons actually reflect its underlying judgment is a practical safety concern, not just an interpretability curiosity. We introduce CogFaith, a counterfactual framework for auditing the behavioral faithfulness of LLM-generated rationales. For each transcript, the target LLM produces a prediction and free-form reasons with cited evidence; the reasons are mapped to cognitive-linguistic categories, the cited evidence is locally removed, and the same model re-evaluates the edited transcript. We evaluate four LLMs on 100 PROCESS-2 transcripts (50 healthy controls, 50 dementia). Of 124 valid counterfactual interventions, 29.8\\% changed the original prediction, compared with 0/32 cosmetic placebo edits and 11/124 (8.9\\%) length-matched deletion placebo edits. Non-flipped targeted edits also produced small confidence shifts away from impairment across all four models. In 16.4\\% of testable rationales, the cited evidence did not even contain the claimed phenomenon. These results indicate partial behavioral faithfulness: self-cited evidence influences model behavior, but plausible rationales do not always determine the final judgment.",
+    "authors": [
+      "Xuan Zhang",
+      "Guiling Wang"
+    ],
+    "date": "2026-12-13",
+    "updated": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.20329",
+    "primary_category": "cs.CL",
+    "comment": "6 pages, 2 figures, 4 tables. Accepted to the 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM 2026)",
+    "suggested_category": "clinical-alignment",
+    "suggest_score": 0.603
+  },
+  {
+    "id": "2612.19652",
+    "version_id": "2612.19652v1",
+    "title": "Reading Space, Learning Regions: Grounding and Policy Optimization for Medical Reasoning Segmentation",
+    "abstract": "Medical reasoning segmentation requires interpreting clinical queries and delineating corresponding image regions. Our analyses reveal limited linear decodability of spatial attributes from segmentation-token representations and show that continuous losses can decrease without changing discrete spatial decisions. We propose AFFIRM-Seg, combining affinity-guided grounding with Counterfactual Spatial Policy Optimization (CSPO). AffiConn aligns contextual answer and segmentation-token representations with image features through learned affinities, producing sparse semantic and dense spatial prompts with coarse-mask supervision. CSPO models mask generation as a conditional Bernoulli policy and compares foreground and background Hard Dice rewards at each location while holding other sampled actions fixed. These counterfactual differences guide location-specific updates to AffiConn and the segmentation decoder, complementing group-relative language-policy optimization without additional segmentation-network evaluations. We further introduce ComLesion++-24K, comprising 24,017 samples from 26 public datasets with expanded coverage of challenging lesions and anatomical structures. AFFIRM-Seg achieves 47.17% Dice on ComLesion++-24K and 51.46% on U-MRG-14K, surpassing the strongest competing baseline on each dataset by 7.36 and 1.29 percentage points, respectively. Ablations support the complementary contributions of spatial grounding and policy optimization.",
+    "authors": [
+      "Yuming Chen",
+      "Tao Zhou",
+      "Yawen Huang",
+      "Yi Zhou"
+    ],
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "url": "https://arxiv.org/abs/2612.19652",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "knowledge-grounded",
+    "suggest_score": 0.333
+  },
+  {
+    "id": "2612.20113",
+    "version_id": "2612.20113v1",
+    "title": "DxSkill: How Feedback Shapes Clinical Agents' Learning from Experience",
+    "abstract": "Physicians continually refine their diagnostic reasoning by learning from patient encounters and feedback. Can language-model-based clinical agents similarly turn experience into reusable skills that improve future diagnoses? We introduce DxSkill, a framework in which agents diagnose patients, reflect on each encounter, and revise skills without changing model weights. On the MIMIC Clinical Decision Making (MIMIC-CDM) benchmark, we compare five feedback conditions, ranging from reflection on the encounter alone to clinical guidelines and personalized advice from a stronger model. For the Qwen student, reflection without correctness feedback reduces accuracy from 77.5% to 28.2%, whereas providing the correct diagnosis yields 86.9%. Personalized teacher advice reaches 89.1% while lowering simulated clinical costs relative to no skill learning. Further experiments show that skill organization and patient order affect learning, while the advantage of a stronger skill reviser narrows when the correct diagnosis is provided. Tracing skill revisions reveals how agents discard useful instructions or retain harmful rules. Targeted edits to these skills improve diagnosis or restore laboratory access in the skill libraries examined. These findings suggest that reusable agent skills can support learning across clinical encounters, but their value depends on the feedback received and how experience is translated into guidance for future patients. Our code is hosted at https://github.com/jiaweixu98/DxSkill-Feedback.",
+    "authors": [
+      "Jiawei Xu",
+      "Yiming Xiong",
+      "Yining Wu",
+      "Jinrui Fang",
+      "Eunseo Kang",
+      "Yan Han",
+      "Peihao Wang",
+      "Pan Li",
+      "Ying Ding"
+    ],
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "url": "https://arxiv.org/abs/2612.20113",
+    "primary_category": "cs.CL",
+    "comment": "14 pages, 7 figures, 11 tables",
+    "suggested_category": "benchmark",
+    "suggest_score": 0.667
+  },
+  {
+    "id": "2612.20265",
+    "version_id": "2612.20265v1",
+    "title": "Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning",
+    "abstract": "Vision-language models (VLMs) have demonstrated strong visual reasoning capabilities and are increasingly adopted for medical imaging, including MRI. However, pathology recognition with medical VLMs is commonly trained and evaluated using multiple-choice questions (MCQs), leaving their generalization beyond predefined answer choices unclear. On a fastMRI+ derived knee and brain MRI benchmark, we show that an MCQ-trained VLM achieves 96% accuracy in the standard MCQ setting, but performance drops to 57% when answer choices are shuffled and falls below 7% when the model must identify the pathology from the full curated vocabulary, revealing limited generalization beyond the MCQ setting. To address this limitation, we propose a two-stage training framework over the full pathology vocabulary. We first perform parameter-efficient supervised fine-tuning, followed by Group Relative Policy Optimization (GRPO) to further improve generalization, yielding substantial gains in full-vocabulary (FV) accuracy and robustness to answer-option order. We further extend the framework with Rank-DDx, which generates a ranked top-3 differential using rank-wise credit assignment and substantially improves top-3 recall while preserving top-1 accuracy. Our results highlight the importance of moving beyond MCQ-based training toward more generalizable and clinically meaningful pathology recognition with medical VLMs. Code will be released.",
+    "authors": [
+      "Ahmet Salih Yaman",
+      "Yaşar Utku Alçalar",
+      "Yingxue Zhou",
+      "Mehmet Akçakaya"
+    ],
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "url": "https://arxiv.org/abs/2612.20265",
+    "primary_category": "cs.CV",
+    "comment": "A shorter version was accepted at the NeurIPS 2026 Workshop on World Models for High-Stakes Health (WMHS)",
+    "suggested_category": "rlvr",
+    "suggest_score": 0.949
+  },
+  {
+    "id": "2612.19727",
+    "version_id": "2612.19727v1",
+    "title": "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research",
+    "abstract": "Large language models are rapidly entering biomedical research ahead of established evaluative standards. We show that life-science inference is stratified by epistemic value and formalize this as a three-rung Epistemological Ladder: theory-driven reasoning, interpretable machine learning, and opaque foundation models. Moving down the ladder for scale is often necessary; preserving scientific rigor requires retaining the instruments to climb back up. We define seven criteria for epistemic ascent and apply them to a published re-analysis of the terminated AMARANTH trial alongside a calibrated synthetic trial simulation. Both studies achieve only partial ascent and fail in complementary ways: simulation provides calibration unavailable in single trials, while clinical re-analysis supplies real-world cohort provenance. Finally, we propose concrete governance updates to reporting guidelines, emphasizing that declaring where machine inference stops is essential for trustworthy AI-assisted clinical science.",
+    "authors": [
+      "Ernesto Damiani",
+      "Mariapia Abbracchio"
+    ],
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "url": "https://arxiv.org/abs/2612.19727",
+    "primary_category": "cs.AI",
+    "comment": "13 pages, 3 figures",
+    "suggested_category": "clinical-alignment",
+    "suggest_score": 0.603
+  },
+  {
+    "id": "2612.19850",
+    "version_id": "2612.19850v1",
+    "title": "SHINE: Uncertainty-Aware Specular Reflection Removal in Endoscopic Imaging with Cascaded State-Space Models",
+    "abstract": "Specular highlights are pervasive artifacts in medical imaging modalities, in which direct illumination of moist tissue surfaces produces saturated reflections that obscure anatomical detail and degrade downstream analysis. Existing methods produce overconfident point estimates without quantifying uncertainty, a critical limitation at ambiguous highlight boundaries where segmentation errors propagate into removal pipelines. We propose SHINE, a cascaded dual-pathway framework that unifies state-space models, multi-granularity spatial attention, and evidential uncertainty quantification for highlight detection and uncertainty-conditioned removal. We introduce Multi-Granularity State Space Attention (MGSSA), employing State Space Models (SSMs) at complementary channel granularities to capture long-range spatial features. Furthermore, we propose Dynamic Evidential State-Space Reasoning with Boundary-Aware Evidential Refinement (DESSR-BAER) to embed Dirichlet-based evidential reasoning within spatial state-space dynamics and boundary-guided refinement, producing pixel-wise evidential uncertainty maps. These uncertainty estimates internally gate ambiguous features and externally condition adaptive inpainting proportional to detection confidence. Experiments on three endoscopic benchmarks show competitive detection with the lowest HD95 on all three, consistent tissue restoration, and benchmarking of uncertainty against softmax confidence, predictive entropy, and a plain evidential baseline rather than asserting it as calibrated.",
+    "authors": [
+      "Tanishq Rachamalla",
+      "Aryan Das",
+      "Koushik Biswas",
+      "Moloud Abdar",
+      "Arnab Bhattacharya",
+      "Vinay Kumar Verma"
+    ],
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "url": "https://arxiv.org/abs/2612.19850",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "benchmark",
+    "suggest_score": 0.333
+  },
+  {
     "id": "2612.18021",
     "version_id": "2612.18021v1",
     "title": "Sample-Wise Optimisation Geometry for Discovering Domain Specialists Around Pretrained Models",
@@ -123,6 +289,27 @@
     "comment": "17 pages, 5 figures",
     "suggested_category": "benchmark",
     "suggest_score": 1.0
+  },
+  {
+    "id": "2612.19176",
+    "version_id": "2612.19176v1",
+    "title": "KRIOS: Knowledge Boundary-Grounded On-Policy Self-Distillation for Medical Vision-Language Models",
+    "abstract": "Medical Large Vision-Language Models (Med-LVLMs) have demonstrated promising capabilities in medical image interpretation and clinical reasoning. However, limited visual grounding and overreliance on linguistic priors may lead to unsupported diagnostic inferences that exceed the imaging modality's capabilities. Existing hallucination mitigation methods primarily focus on generation reliability and knowledge supplementation, while current alignment strategies lack explicit modality-specific diagnostic guidance. To address these limitations, we propose KRIOS, a knowledge boundary-aware Med-LVLM that integrates modality-specific knowledge boundary rules with clinical boundary-aware on-policy self-distillation. First, we introduce Modality-Specific Knowledge Boundary Rules to characterize finding assessability, descriptive granularity, and diagnostic support strength, constraining unsupported clinical inferences. Second, we develop Clinical Boundary-Aware On-Policy Self-Distillation (CB-OPSD), which moves beyond static rule prompting by integrating modality-specific diagnostic boundaries into on-policy self-distillation, leveraging teacher-guided learning on student-generated trajectories to promote clinically grounded diagnostic reasoning. Complementary reference-sequence supervision further reinforces clinically relevant information. Experiments on IU-Xray and MIMIC-CXR demonstrate that KRIOS outperforms existing methods in both medical report generation and visual question answering. Notably, KRIOS achieves an average report generation score of 30.55 on MIMIC-CXR and a VQA F1 score of 88.98 on IU-Xray, surpassing the strongest baselines by 5.23 and 3.09 points.",
+    "authors": [
+      "Guanyu Chen",
+      "Jia Han",
+      "Ying Chen",
+      "Jingchi Liao",
+      "Zengxiang Li",
+      "Qiankun Li"
+    ],
+    "date": "2026-12-09",
+    "updated": "2026-12-09",
+    "url": "https://arxiv.org/abs/2612.19176",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "mllm-imaging",
+    "suggest_score": 1.508
   },
   {
     "id": "2612.15019",
@@ -476,6 +663,22 @@
     "comment": "41 pages, 6 figures",
     "suggested_category": "benchmark",
     "suggest_score": 0.333
+  },
+  {
+    "id": "2612.19135",
+    "version_id": "2612.19135v1",
+    "title": "SurgBoardBench: A Multimodal Benchmark of Surgical Knowledge Work Across the Course of the Surgical Patient",
+    "abstract": "Surgical knowledge work is visual and sequential. A surgeon reads anatomy from cross-sectional imaging, endoscopy, angiography and operative video; decides whether and how to operate; recognizes what is in the operative field; and manages the course that follows. Benchmarks for medical language and vision-language models test isolated questions, mostly text or single radiology and pathology images, and do not follow a patient through an operation. We introduce SurgBoardBench, 60 surgical cases across 12 specialties, each adapted from a published, consented, open-access case report and presented as four linked stages: diagnosis, operative decision, intraoperative recognition and postoperative management. The 240 stages carry 276 clinical views, including 95 video clips presented as 700 timestamped stills, and are scored against 720 weighted rubric criteria by a blinded grader whose every credited criterion must be supported by a verified quotation from the answer. We evaluated nine multimodal models under byte-identical inputs. Claude Opus 5.5 scored 84.8 (95% CI 81.6-87.7) and was significantly ahead of all other models, followed by Qwen4-Max (79.5), Gemini 4 Carbon (77.4), Kimi K3.1 Pro (75.2) and GPT-6.2 Sol (67.4). Four medical-domain models scored 16.2 to 46.9. The intraoperative stage, built around operative video, was the hardest stage for most models, and misreading of the images or video accounted for 33 of 101 sampled missed criteria on stages with views. Scores did not differ significantly between cases published earlier and those published within months of the models' release. SurgBoardBench measures the visual, procedural reasoning that distinguishes surgery and separates current models clearly.",
+    "authors": [
+      "Colin Son"
+    ],
+    "date": "2026-12-06",
+    "updated": "2026-12-06",
+    "url": "https://arxiv.org/abs/2612.19135",
+    "primary_category": "cs.CV",
+    "comment": "13 pages, 10 figures, 4 tables. Code and leaderboard: https://github.com/SeldingerMed/surgboardbench ; data: https://huggingface.co/datasets/seldingermed/surgboardbench",
+    "suggested_category": "benchmark",
+    "suggest_score": 0.667
   },
   {
     "id": "2612.09562",
