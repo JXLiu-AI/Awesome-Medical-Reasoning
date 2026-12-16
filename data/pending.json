@@ -1,5 +1,30 @@
 [
   {
+    "id": "2612.24124",
+    "version_id": "2612.24124v1",
+    "title": "OmniMRExam: A Comprehensive Multimodal Benchmark and a Vision-Language Model for Multi-Sequence MRI Understanding",
+    "abstract": "Magnetic resonance imaging (MRI) relies on multiple sequences that provide complementary information, making their joint interpretation essential for clinical diagnosis. Despite recent advances in medical multimodal large language models (MLLMs), existing approaches and benchmarks predominantly focus on individual 3D volumes or specific anatomical regions, leaving their ability to integrate information across MRI sequences insufficiently evaluated. To address this gap, we introduce OmniMRExam, a large-scale, multicenter MRI benchmark comprising 4,177 examinations, 44,140 3D image volumes, and 8,500 vision-language tasks from over 15 clinical centers, covering 53 anatomical sites across seven body regions. Our systematic evaluation of 25 MLLMs across eight clinical dimensions reveals substantial limitations in quantitative multi-sequence reasoning and susceptibility to hallucinations. Motivated by these findings and the computational challenges of multi-sequence interpretation, we introduce OmniMR, a native 3D MLLM featuring spatially guided visual token merging to efficiently integrate information across MRI sequences. OmniMR outperforms the strongest baseline by 5.85 percentage points in closed-ended visual question answering and achieves the highest scores across all three report generation metrics, while reducing visual tokens per volume by 75%. The code, model, and benchmark will be released on https://github.com/Frankenstein2026/OmniMRExam.",
+    "authors": [
+      "Heming Dong",
+      "Yibing Fu",
+      "Yihao Niu",
+      "Jun Zhao",
+      "Haoyuan Hu",
+      "Hongming Shan",
+      "Wei Ji",
+      "Lai Jiang",
+      "Mai Xu",
+      "Huidong Xie"
+    ],
+    "date": "2026-12-15",
+    "updated": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.24124",
+    "primary_category": "cs.CV",
+    "comment": "12 pages, 5 figures, 5 tables",
+    "suggested_category": "mllm-imaging",
+    "suggest_score": 1.206
+  },
+  {
     "id": "2612.22478",
     "version_id": "2612.22478v1",
     "title": "RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation",
