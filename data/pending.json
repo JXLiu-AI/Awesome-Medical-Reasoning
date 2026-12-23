@@ -1,5 +1,92 @@
 [
   {
+    "id": "2612.36561",
+    "version_id": "2612.36561v1",
+    "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+    "abstract": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, verify each step against existing image annotations, and credit the resulting reward only to the step that earned it, turning ordinary annotations into process supervision without reference reasoning traces. Existing annotations, however, are scattered across heterogeneous formats and rarely cover multi-image questions. We therefore construct MedTrace-Data, which unifies them into step-level references and composes multi-image, multi-slice, and knowledge-intensive queries whose references are known by construction. Scaled to 4B and 9B and extended via MedTrace-Next (reasoning-oriented curation and second-stage RL), our models excel across single- and multi-image regimes: \\textbf{MedTrace-9B} reaches 62.6\\% on MedFrameQA, while MedTrace-9B-Next achieves the highest average across six benchmarks. Under the same Stage~1 data and training budget, MedTrace leads five answer-level and two step-level RL baselines by 1.00 to 3.14 percentage points on the six-benchmark average.",
+    "authors": [
+      "Yifan Lu",
+      "Haolin Yang",
+      "Ziyun Zou",
+      "Adinath Madhavrao Dukre",
+      "Yulong Li",
+      "Xiwei Liu",
+      "Jianxu Chen",
+      "Abhijit Das",
+      "Youssef Mohamed",
+      "Huifa Li",
+      "Imran Razzak"
+    ],
+    "date": "2026-12-22",
+    "updated": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.36561",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "rlvr",
+    "suggest_score": 0.949
+  },
+  {
+    "id": "2612.36713",
+    "version_id": "2612.36713v1",
+    "title": "mcDINO: Revisiting the Need for Domain-Specific Pretraining in Scientific Imaging",
+    "abstract": "Scientific imaging increasingly relies on foundation models pretrained on domain-specific data. Yet such datasets are costly to assemble, and since channels vary in number and meaning even within a field, the resulting models do not always transfer across datasets. We revisit the question of whether domain-specific pretraining is necessary at all by adapting a single foundation model pretrained on natural images, which are far more abundant. Such models expect three color channels, and we find that the fusion depth, i.e. where in the backbone the channels of a scientific image are combined, decides whether the adaptation works. In controlled experiments, early fusion breaks down as channels are added, and late fusion as tasks require reasoning across channels. We therefore propose multichannel DINO (mcDINO), which adapts DINOv3 through mid fusion: the first blocks process each channel separately, the remaining blocks process them jointly. Channel representations are most aligned near the best fusion depth, which gives a label-free starting point for choosing it on new datasets. Without any domain-specific pretraining, mcDINO is best or within one point of the best specialized model on 14 of 16 multichannel benchmarks across microscopy, remote sensing and radiology. In radiology, it also outperforms the best entries with published methods on the hidden test sets of the PI-CAI and MAMA-MIA challenges. The exception is H&E histopathology, where millions of slides share one standardized stain and pathology foundation models stay ahead. These findings suggest that domain-specific pretraining pays off where very large pretraining corpora share the channels of the downstream task. Elsewhere, adapting a natural-image model is the far cheaper alternative. Code is available at https://github.com/virdx/mcdino.",
+    "authors": [
+      "Paul Jünger",
+      "Matilde Fonseca",
+      "Neerav Karani",
+      "Moritz Stammel",
+      "Alejandro Ungria Hirte",
+      "Patrick Schelb",
+      "Jacob Murray",
+      "Jonas Kohler"
+    ],
+    "date": "2026-12-22",
+    "updated": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.36713",
+    "primary_category": "cs.CV",
+    "comment": "",
+    "suggested_category": "mllm-pathology",
+    "suggest_score": 1.134
+  },
+  {
+    "id": "2612.37426",
+    "version_id": "2612.37426v1",
+    "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+    "abstract": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kernel (NTK) prefix operators to factual retrieval and multi-hop reasoning exposes a fundamental Smoothness---Recall Paradox: a rank-$D_{\\mathrm{eff}}$ static operator achieves $1 - O(1/M)$ output cosine similarity on diffuse queries as prefix length $M$ grows, yet incurs an irreducible $Ω((1 - D_{\\mathrm{eff}}/M)\\mathrm{Var}(V))$ mean-squared error on sharp verbatim lookup, collapsing passkey recall to 0%. Further, under Rotary Position Embeddings (RoPE), token pooling fails to commute with $SO(2)^{d/2}$ rotations, inducing query-position covariate shift and high-frequency Dirichlet kernel cancellation across pooled keys. We resolve these pathologies by deriving Duo-NTK, a training-free, closed-form dual-regime composable memory over the exact partitioned Log-Sum-Exp (LSE) monoid that admits six major KV compression paradigms as boundary degenerations. Minimizing post-prefix reconstruction risk under a fixed memory budget bifurcates heads by spectral concentration: diffuse streaming heads (~65% of KV heads) compile into zero-KV-slot Cholesky NTK operators with closed-form holdout Wiener shrinkage at post-prefix Target-RoPE positions, freeing budget to concentrate un-averaged ridge-leverage span anchors with Top-$k$ chunk LSE routing onto sparse retrieval heads (~35%). We prove a chunk-count-independent partitioned error bound and closed-form Wiener optimality. Across Qwen2.5 (1.5B, 7B) and Llama-3.1-8B on LongBench and RULER (4K--16K) against 12 baselines (2023--2026), Duo-NTK (8.0x) ranks first on LongBench across both 7B/8B models (32.45 and 34.99) and reaches 75%--90% 16K RULER recall on Llama-3.1-8B at 3.6x--9.0x fewer active decode slots.",
+    "authors": [
+      "Xiaoyu Li",
+      "Chiwun Yang",
+      "Penghao Jiang",
+      "Zheng Gao",
+      "Jiaojiao Jiang"
+    ],
+    "date": "2026-12-22",
+    "updated": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.37426",
+    "primary_category": "cs.LG",
+    "comment": "",
+    "suggested_category": "",
+    "suggest_score": 0.0
+  },
+  {
+    "id": "2612.35713",
+    "version_id": "2612.35713v1",
+    "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+    "abstract": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash, Gemini 3.8 Flash, Qwen4-35B-A3B, and Inkling-2-Mini). Each model ran as a standalone Base Model (Alone), with the foundational Harness Policy Layer (Rules), and within the Full CliniAtlas Harness (Pipeline), which adds adaptive routing, live multi-source medical retrieval, conditional structured review, and citation validation. All 525 cases were graded once per arm using Amazon Bedrock Claude Sonnet 5.5 (low reasoning), with a random 20% sample ($n = 105$) independently re-graded by GPT-5.4. Pooled length-adjusted scores increased monotonically from 45.0% (Alone) to 57.6% (Rules; $+12.7$ percentage points [pp], $p < 0.0001$) and 60.7% (Pipeline; $+3.0$ pp over Rules, $p = 0.0127$; $+15.7$ pp cumulative, $p < 0.0001$), with 75% of the total gain driven by raw clinical criteria. Moreover, Rules dominated clinical writing ($+27.7$ pp) and red-teaming ($+24.2$ pp), whereas Pipeline drove the largest incremental lift in medical research ($+9.8$ pp over Rules). Cumulative gains persisted on untouched cases ($n = 205$; $+13.8$ pp, $p < 0.0001$) and under GPT-5.4 ($+14.5$ pp; $κ= 0.86$), while Pipeline minus Rules attenuated on untouched subsets ($+1.6$ pp, $p = 0.3205$). Operationally, Pipeline lifted inline citations to 79.2%-81.5% and cut empty outputs by 82% (median latency 30.1-54.7 s). In conclusion, pairing a clinical policy layer with bounded retrieval and review yielded consistent benchmark gains across all four models, while prospective clinician-adjudicated validation remains necessary.",
+    "authors": [
+      "Josip Vrdoljak",
+      "Ivan Luksic",
+      "Domjan Baric"
+    ],
+    "date": "2026-12-21",
+    "updated": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35713",
+    "primary_category": "cs.AI",
+    "comment": "17 pages, 5 figures, 8 tables",
+    "suggested_category": "clinical-alignment",
+    "suggest_score": 0.905
+  },
+  {
     "id": "2612.34198",
     "version_id": "2612.34198v1",
     "title": "When Specifications Are Only Partially Formalized: Towards Reliable Clinical Reasoning",
